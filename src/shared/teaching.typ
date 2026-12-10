@@ -51,7 +51,7 @@
   date: [2016 -- 2022],
   location: [Tehran, Iran],
   description: list(
-    [*Workshops*: Intro to IoT Platforms (SSC IoT Summer Course, 2017); Advanced Python (SSC IoT Summer Course, 2017); Intro to Golang (8th Amirkabir Linux Festival, 2016).],
-    [*Presentations*: Intro to IoT Platform (2nd Iran IoT Conference, 2017); NATS as a message broker (12th & 13th Amirkabir Linux Festival, 2021--2022); Linux Virtualization (11th & 13th Amirkabir Linux Festival, 2020--2022); Golang, The Future of C (9th Amirkabir Linux Festival, 2017).],
+    [*Workshops*: IoT Platforms and Advanced Python (SSC IoT Summer Course, 2017); Intro to Golang (Amirkabir Linux Festival, 2016).],
+    [*Talks*: NATS, Linux Virtualization, and Golang (Amirkabir Linux Festival, 2017--2022); IoT Platforms (Iran IoT Conference, 2017).],
   ),
 )

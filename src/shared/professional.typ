@@ -34,15 +34,35 @@
 )
 
 // Baly is the Iraqi ride-hailing super app, founded in 2021 (Bloomberg called
-// it three months old on 2022-01-28) and built on Snapp!'s stack. By Parham's
-// own account on 2026-12-10, his work from Nov 2021 was for Baly and his title
-// there was Software Engineer, so every bullet of that period sits here and
-// none under Snapp!.
+// it three months old on 2022-01-28) and built on Snapp!'s stack. Parham gave
+// the title (Software Engineer) and the dates on 2026-12-10. The bullets are
+// his Baly dispatching work from the vault's Baly notes: Golchin, Herald, the
+// AI offering platform and the work with the product team.
 #cv-entry(
   title: [Software Engineer],
   society: [Baly --- Iraq's leading ride-hailing super app],
   date: [Nov 2021 -- Dec 2025],
   location: [Remote --- Iraq],
+  description: list(
+    [Owned *Golchin*, which offers every ride to drivers: it finds and ranks nearby drivers over *NATS* and *RabbitMQ*. Retired its batch matching.],
+    [Owned *Herald*, which delivers ride events to the apps over *MQTT* (*EMQX*), *Valkey*-backed polling, and push.],
+    [Building the *AI offering platform* that will serve the data science team's ride-offering model.],
+    [Worked closely with the product team to turn dispatching and messaging requirements into releases.],
+  ),
+  tags: ("Go", "NATS", "RabbitMQ", "MQTT", "EMQX", "Valkey", "Dispatching", "AI"),
+)
+
+// Descriptors exist because Snapp!, Nahalco and Avidnet mean nothing to a
+// European reviewer. The scale figure is the point: it lets "300k messages/sec"
+// below be read as consumer-platform scale rather than an isolated number.
+#cv-entry-start(
+  society: [Snapp! --- Iran's largest ride-hailing platform, 50M+ users],
+  location: [Tehran, Iran],
+)
+
+#cv-entry-continued(
+  title: [Senior Cloud Engineer],
+  date: [Oct 2020 -- Oct 2021],
   description: list(
     [Led the design and implementation of a company-wide cloud platform, progressing to lead engineer for platform architecture.],
     [Engineered Kubernetes operators (CRDs) to automate ArgoCD authentication and authorization.],
@@ -55,25 +75,13 @@
     [Mentored engineering teams on best practices for messaging systems, including NATS.],
     [Improved Central Messaging Queue uptime by 5% by creating a unified client SDK.],
     // The three bullets below were taken from Parham's own LinkedIn description
-    // of this period, not invented, when the Nobitex entry was removed. He
-    // placed them under Baly with the rest on 2026-12-10.
+    // of this period, not invented, when the Nobitex entry was removed. They are
+    // Snapp work by his own account.
     [Implemented monitoring and alerting for real-time application observability using *OpenTelemetry*.],
     [Deployed *RabbitMQ* and *Redis* on *Kubernetes* through their operators and custom resources.],
     [Sharded the chat-message *MongoDB* cluster, cutting response time by 50%.],
   ),
   tags: ("Kubernetes", "ArgoCD", "NATS", "OpenTelemetry", "KServe", "Airflow", "Kafka", "Strimzi"),
-)
-
-// Descriptors exist because Snapp!, Nahalco and Avidnet mean nothing to a
-// European reviewer.
-#cv-entry-start(
-  society: [Snapp! --- Iran's largest ride-hailing platform, 50M+ users],
-  location: [Tehran, Iran],
-)
-
-#cv-entry-continued(
-  title: [Senior Cloud Engineer],
-  date: [Oct 2020 -- Oct 2021],
 )
 
 #cv-entry-continued(
@@ -120,7 +128,7 @@
   date: [Jun 2014 -- May 2016],
   location: [Tehran, Iran],
   description: list(
-    [*WebRTC Innovation*: Achieved an in-application video call solution using *WebRTC* based on the *Pion Framework (Go)*; this was one of the earliest adoptions of Pion in the region, handling 1,000 concurrent calls via distributed design.],
+    [Built in-app video calls on *WebRTC* with *Pion (Go)*, one of its earliest adoptions in the region, handling 1,000 concurrent calls.],
     [Increased application installation rate by 5% through the addition of stable video calling features.],
   ),
   tags: ("WebRTC", "Pion", "Go"),
