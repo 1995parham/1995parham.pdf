@@ -36,23 +36,31 @@
 // Baly is the Iraqi ride-hailing super app, founded in 2021 (Bloomberg called
 // it three months old on 2022-01-28) and built on Snapp!'s stack. Parham gave
 // the title (Software Engineer) and the dates on 2026-12-10. The bullets are
-// his Baly dispatching work from the vault's Baly notes: Golchin, Herald, the
-// AI offering platform and the work with the product team.
+// his Baly work from the vault's Baly notes: dispatching (Golchin, Colony,
+// Garage, Murche), the messaging layer (Herald, Kalagh, Pushman, Heliograph,
+// mast, the data-team streams), the AI offering platform, chat moderation and
+// the work with the product team. The location is the headquarters, the UAE.
 #cv-entry(
   title: [Software Engineer],
   society: [Baly --- Iraq's leading ride-hailing super app],
   date: [Nov 2021 -- Dec 2025],
-  location: [Remote --- Iraq],
+  location: [Remote --- UAE],
   description: list(
-    [Owned *Golchin*, which offers every ride to drivers: it finds and ranks nearby drivers over *NATS* and *RabbitMQ*. Retired its batch matching.],
+    [Owned *Golchin*, which offers every ride to drivers, ranking nearby drivers over *NATS* and *RabbitMQ*.],
     [Owned *Herald*, which delivers ride events to the apps over *MQTT* (*EMQX*), *Valkey*-backed polling, and push.],
+    [Owned the messaging layer: *NATS JetStream*, *Kalagh* (ride pushes), and *Pushman* (iOS *Live Activity* via *APNs*).],
+    [Took over *Colony* (driver locations by *H3* hexagon), *Garage*, and *Murche*, cutting Murche's p99 from 80 ms to 10 ms.],
+    [Owned *Heliograph*, the in-app driver-passenger voice call over *WebRTC* with signaling over MQTT.],
+    [Wrote *mast*, an open-source *Go* *MQTT* broker on *NATS JetStream* with a *Raft* quorum; it serves Baly Egypt.],
+    [Streamed app connection events and in-app message analytics to *NATS* for the data team to load into *ClickHouse*.],
+    [Designed Iraqi Arabic chat moderation: a word list blocks 212 abusive terms in 20 µs; *OpenAI* checks only ambiguous words.],
     [Building the *AI offering platform* that will serve the data science team's ride-offering model.],
     [Worked closely with the product team to turn dispatching and messaging requirements into releases.],
   ),
-  tags: ("Go", "NATS", "RabbitMQ", "MQTT", "EMQX", "Valkey", "Dispatching", "AI"),
+  tags: ("Go", "NATS", "JetStream", "RabbitMQ", "MQTT", "EMQX", "Redis", "WebRTC", "ClickHouse", "AI"),
 )
 
-// Descriptors exist because Snapp!, Nahalco and Avidnet mean nothing to a
+// Descriptors exist because Snapp! and Nahalco mean nothing to a
 // European reviewer. The scale figure is the point: it lets "300k messages/sec"
 // below be read as consumer-platform scale rather than an isolated number.
 #cv-entry-start(
@@ -108,8 +116,9 @@
   tags: ("IoT", "Mainflux", "Microservices", "Embedded"),
 )
 
-// Nahalco and Avidnet were both part-time roles held while completing the
-// B.Sc. (2013--2017), which is why their ranges overlap each other.
+// Nahalco was a part-time role held while completing the B.Sc. (2013--2017).
+// Avidnet, a part-time role of the same years, was removed on 2026-12-10 at
+// Parham's request.
 #cv-entry(
   title: [Software Engineer (part-time)],
   society: [Nahalco],
@@ -120,16 +129,4 @@
     [Provided a data-processing pipeline using *Apache Spark* to ingest stock information.],
   ),
   tags: ("GraphQL", "Spark"),
-)
-
-#cv-entry(
-  title: [Software Engineer (part-time)],
-  society: [Avidnet],
-  date: [Jun 2014 -- May 2016],
-  location: [Tehran, Iran],
-  description: list(
-    [Built in-app video calls on *WebRTC* with *Pion (Go)*, one of its earliest adoptions in the region, handling 1,000 concurrent calls.],
-    [Increased application installation rate by 5% through the addition of stable video calling features.],
-  ),
-  tags: ("WebRTC", "Pion", "Go"),
 )
