@@ -15,6 +15,11 @@ iran:
     @mkdir -p build
     typst compile src/cv.typ build/parham-iran.pdf --input profile=iran --font-path fonts
 
+# spain variant aimed at data-engineering roles → build/parham-data.pdf
+data:
+    @mkdir -p build
+    typst compile src/cv.typ build/parham-data.pdf --input profile=spain --input focus=data --font-path fonts
+
 # cover letter → build/parham-<name>-cover-letter.pdf (e.g. `just letter synadia`)
 # --root src: letters live one level deeper than cv.typ and read the profile
 # metadata from ../profile_<region>/, which escapes the default sandbox

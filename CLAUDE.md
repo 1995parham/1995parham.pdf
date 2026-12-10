@@ -9,8 +9,17 @@ package.
 just build          # both variants into build/
 just spain          # build/parham-spain.pdf
 just iran           # build/parham-iran.pdf
+just data           # build/parham-data.pdf (spain profile, data-engineering focus)
 just watch spain    # live rebuild
 ```
+
+A **focus** is optional (`--input focus=data`). It swaps the summary, the
+skills and the headline (`header_quote`) for files under `src/focus_<name>/`,
+and adds ATS keywords, while every experience, project and education entry
+stays shared. `focus_data` aims at data-engineering roles. Its summary and
+skills claim only what an entry or Parham's own tooling backs: no Snowflake
+and no Pandas, since nothing evidences them. A focus is named by the kind of
+role, never by the employer, because this repository is public.
 
 A profile **must** be passed explicitly (`--input profile=spain|iran`); there is
 no default and `src/cv.typ` panics without one. XCharter is vendored under
@@ -60,6 +69,7 @@ When you add a letter under `src/letters/` here, add the matching task in `~/org
 - `src/profile_<region>/metadata.toml` — **the only** per-region difference: the
   contact block. Everything else is shared, so the variants cannot drift.
 - `src/shared/*.typ` — all section content. Editing these changes every variant.
+- `src/focus_<name>/` — the summary and skills of an optional focus; see Build.
 
 The `spain` profile carries the Spanish Vodafone number and adds a `[personal.info.custom-visa]` line stating work authorization,
 because non-EU candidates get screened out unless that is visible up front.
