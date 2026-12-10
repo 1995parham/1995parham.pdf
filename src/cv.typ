@@ -24,7 +24,7 @@
     "Senior Data & Software Engineer · 10+ years of Python, AWS and data pipelines",
   )
   m.inject.injected_keywords_list += (
-    "Data Engineering", "Data Pipelines", "ETL", "ELT", "SQL",
+    "Data Engineering", "Data Pipelines", "Pandas", "Polars", "ETL", "ELT", "SQL",
     "Stream Processing", "Apache Spark", "EC2", "Generative AI",
     "AI Coding Agents", "Claude Code", "Pydantic AI", "LiteLLM", "Ollama",
     "CI/CD", "GitHub Actions", "SDLC", "Software Architecture",

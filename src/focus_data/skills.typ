@@ -20,6 +20,8 @@
   type: [Data Pipelines],
   info: [
     #cv-skill-tag([Airflow])
+    #cv-skill-tag([Pandas])
+    #cv-skill-tag([Polars])
     #cv-skill-tag([ETL / ELT])
     #cv-skill-tag([Apache Spark])
     #cv-skill-tag([Kafka])

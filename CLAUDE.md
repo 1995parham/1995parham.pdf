@@ -17,8 +17,8 @@ A **focus** is optional (`--input focus=data`). It swaps the summary, the
 skills and the headline (`header_quote`) for files under `src/focus_<name>/`,
 and adds ATS keywords, while every experience, project and education entry
 stays shared. `focus_data` aims at data-engineering roles. Its summary and
-skills claim only what an entry or Parham's own tooling backs: no Snowflake
-and no Pandas, since nothing evidences them. A focus is named by the kind of
+skills claim only what an entry or Parham's own tooling backs: no Snowflake,
+since nothing evidences it. A focus is named by the kind of
 role, never by the employer, because this repository is public.
 
 A profile **must** be passed explicitly (`--input profile=spain|iran`); there is
