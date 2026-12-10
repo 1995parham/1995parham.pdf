@@ -14,7 +14,7 @@
 // and the OpenTelemetry bullet below. Do not let a cover letter claim more than
 // that — the Elastic letter already overreached on exactly this.
 
-// Held concurrently with Snapp! through Dec 2025, hence the part-time note —
+// Held concurrently with Baly through Dec 2025, hence the part-time note —
 // an unexplained overlap reads as an error to a recruiter.
 #cv-entry(
   title: [Senior Software Engineer (part-time until Dec 2025)],
@@ -33,17 +33,16 @@
   tags: ("Python", "Django", "Vue", "Docker", "AWS", "EKS", "RAG"),
 )
 
-// Descriptors exist because Snapp!, Nahalco and Avidnet mean nothing to a
-// European reviewer. The scale figure is the point: it lets "300k messages/sec"
-// below be read as consumer-platform scale rather than an isolated number.
-#cv-entry-start(
-  society: [Snapp! --- Iran's largest ride-hailing platform, 50M+ users],
-  location: [Tehran, Iran],
-)
-
-#cv-entry-continued(
-  title: [Senior Cloud Engineer],
-  date: [Oct 2020 -- Dec 2025],
+// Baly is the Iraqi ride-hailing super app, founded in 2021 (Bloomberg called
+// it three months old on 2022-01-28) and built on Snapp!'s stack. By Parham's
+// own account on 2026-12-10, his work from Nov 2021 was for Baly and his title
+// there was Software Engineer, so every bullet of that period sits here and
+// none under Snapp!.
+#cv-entry(
+  title: [Software Engineer],
+  society: [Baly --- Iraq's leading ride-hailing super app],
+  date: [Nov 2021 -- Dec 2025],
+  location: [Remote --- Iraq],
   description: list(
     [Led the design and implementation of a company-wide cloud platform, progressing to lead engineer for platform architecture.],
     [Engineered Kubernetes operators (CRDs) to automate ArgoCD authentication and authorization.],
@@ -56,13 +55,25 @@
     [Mentored engineering teams on best practices for messaging systems, including NATS.],
     [Improved Central Messaging Queue uptime by 5% by creating a unified client SDK.],
     // The three bullets below were taken from Parham's own LinkedIn description
-    // of this period, not invented, when the Nobitex entry was removed. They are
-    // Snapp work by his own account — check them once before the next send.
+    // of this period, not invented, when the Nobitex entry was removed. He
+    // placed them under Baly with the rest on 2026-12-10.
     [Implemented monitoring and alerting for real-time application observability using *OpenTelemetry*.],
     [Deployed *RabbitMQ* and *Redis* on *Kubernetes* through their operators and custom resources.],
     [Sharded the chat-message *MongoDB* cluster, cutting response time by 50%.],
   ),
   tags: ("Kubernetes", "ArgoCD", "NATS", "OpenTelemetry", "KServe", "Airflow", "Kafka", "Strimzi"),
+)
+
+// Descriptors exist because Snapp!, Nahalco and Avidnet mean nothing to a
+// European reviewer.
+#cv-entry-start(
+  society: [Snapp! --- Iran's largest ride-hailing platform, 50M+ users],
+  location: [Tehran, Iran],
+)
+
+#cv-entry-continued(
+  title: [Senior Cloud Engineer],
+  date: [Oct 2020 -- Oct 2021],
 )
 
 #cv-entry-continued(
@@ -84,9 +95,7 @@
   description: list(
     [*Grant Funding*: Secured and managed a \~\$30,000 (100M Toman) university research grant to establish the IoT laboratory and launch pilot projects.],
     [*Low-Level Protocol Design*: Engineered a custom Reliable Layer-2 Transport Protocol (implementing Stop-and-Wait ARQ with Retry logic) on top of raw NRF radio modules to ensure guaranteed packet delivery in noisy environments.],
-    [*Scalability Benchmarking*: Achieved stable performance for 1,000 concurrent IoT devices during load testing of the "Nahal" platform.],
-    [Introduced and extended the open-source *IoT platform Mainflux* to build a scalable backend for environmental monitoring products.],
-    [Developed *microservices* in *Python* and *Golang* to integrate sensors, actuators, and gateways with IoT platforms.],
+    [Extended the open-source *IoT platform Mainflux* with *microservices* in *Python* and *Golang* that integrate sensors, actuators, and gateways for environmental monitoring.],
   ),
   tags: ("IoT", "Mainflux", "Microservices", "Embedded"),
 )
@@ -100,9 +109,9 @@
   location: [Tehran, Iran],
   description: list(
     [Developed a *GraphQL* API for the IoT Platform, enabling users to filter crop data with different filters.],
-    [Provided a data-processing pipeline using *Apache Spark* to ingest stock information, deployed on a *serverless-like* architecture using *Docker Swarm*.],
+    [Provided a data-processing pipeline using *Apache Spark* to ingest stock information.],
   ),
-  tags: ("GraphQL", "Spark", "Docker Swarm"),
+  tags: ("GraphQL", "Spark"),
 )
 
 #cv-entry(
@@ -113,8 +122,6 @@
   description: list(
     [*WebRTC Innovation*: Achieved an in-application video call solution using *WebRTC* based on the *Pion Framework (Go)*; this was one of the earliest adoptions of Pion in the region, handling 1,000 concurrent calls via distributed design.],
     [Increased application installation rate by 5% through the addition of stable video calling features.],
-    [Configured bare-metal infrastructure, including *HPE ProLiant DL380 Gen9* servers with *VMware ESXi*.],
-    [Deployed services using *Docker Swarm* across staging and production environments.],
   ),
-  tags: ("WebRTC", "Pion", "VMware", "Docker Swarm"),
+  tags: ("WebRTC", "Pion", "Go"),
 )
