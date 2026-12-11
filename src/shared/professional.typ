@@ -14,10 +14,11 @@
 // and the OpenTelemetry bullet below. Do not let a cover letter claim more than
 // that — the Elastic letter already overreached on exactly this.
 
-// Held concurrently with Baly through Dec 2025, hence the part-time note —
-// an unexplained overlap reads as an error to a recruiter.
+// Held concurrently with Baly through Dec 2025. The "part-time until Dec
+// 2025" note that explained the overlap was removed on 2026-12-11 at Parham's
+// request, so be ready to explain the 2025 overlap in a screening call.
 #cv-entry(
-  title: [Senior Software Engineer (part-time until Dec 2025)],
+  title: [Senior Software Engineer],
   society: [AveeHealth --- Canadian digital-health company],
   date: [Jan 2025 -- Present],
   // Kept short: the location column is date_width (3.4cm), and
