@@ -53,7 +53,7 @@
   date: [Nov 2021 -- Dec 2025],
   location: [Remote --- UAE],
   description: list(
-    [Ran *GitOps* delivery for more than a dozen production services: *Argo CD* on *OpenShift* and *GitLab CI*, from commit to rollout.],
+    [Ran *GitOps* delivery for more than a dozen production services on *AWS* (*EKS*, *EC2*, *NLB* and *ALB*): *Argo CD* and *GitLab CI*, from commit to rollout.],
     [Put ML models into production on *Triton Inference Server*, ranking drivers for every ride and proving them through *A/B tests*.],
     [Owned the dispatching engine that offers each ride to the best nearby drivers; retired an unused matching mode.],
     [Owned real-time delivery of ride events to driver and passenger apps over *MQTT*, polling, and push, on *NATS JetStream*.],
@@ -65,7 +65,7 @@
     [Rebuilt the company's base images (*Redis*, *RabbitMQ*, *MariaDB*) from source when Bitnami ended its free catalog.],
     [Partnered with product and data science; now building the *AI platform* for the next ride-offering model.],
   ),
-  tags: ("Go", "Argo CD", "GitOps", "Triton", "NATS", "Kafka", "MQTT", "Redis", "WebRTC", "LLM"),
+  tags: ("Go", "AWS", "EKS", "Argo CD", "GitOps", "Triton", "NATS", "Kafka", "MQTT", "Redis", "WebRTC", "LLM"),
 )
 
 // The descriptor exists because Snapp! means nothing to a
