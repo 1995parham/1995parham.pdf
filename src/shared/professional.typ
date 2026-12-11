@@ -37,8 +37,9 @@
 // Baly is a ride-hailing super app in Iraq, Lebanon, Syria and Egypt; the
 // entry names no country, at Parham's request on 2026-12-11. It was founded in
 // 2021 (Bloomberg called it three months old on 2022-01-28) and is built on
-// Snapp!'s stack. Parham gave
-// the title (Software Engineer) and the dates on 2026-12-10. The bullets are
+// Snapp!'s stack. Parham gave the dates on 2026-12-10 and the title on
+// 2026-12-11: Principal Software Engineer (first given as Software Engineer).
+// The bullets are
 // his Baly work from the vault's Baly notes, written as what each piece does
 // rather than by Baly's internal service names (Parham, 2026-12-11): GitOps,
 // model serving (Vidente on Triton), dispatching (Golchin), event delivery
@@ -47,7 +48,7 @@
 // moderation, the Bitnami rebuild and the AI offering platform. The location
 // is the headquarters, the UAE.
 #cv-entry(
-  title: [Software Engineer],
+  title: [Principal Software Engineer],
   society: [Baly --- ride-hailing super app],
   date: [Nov 2021 -- Dec 2025],
   location: [Remote --- UAE],
