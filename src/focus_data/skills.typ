@@ -36,7 +36,19 @@
     #cv-skill-tag([PostgreSQL])
     #cv-skill-tag([MongoDB])
     #cv-skill-tag([Redis])
+    #cv-skill-tag([ClickHouse])
     #cv-skill-tag([Vector Database])
+  ],
+)
+
+#cv-skill(
+  type: [Testing & Quality],
+  info: [
+    #cv-skill-tag([Data Validation])
+    #cv-skill-tag([A/B Testing])
+    #cv-skill-tag([Shadow Testing])
+    #cv-skill-tag([Load Testing])
+    #cv-skill-tag([End-to-End Tests])
   ],
 )
 

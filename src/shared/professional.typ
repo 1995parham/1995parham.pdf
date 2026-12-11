@@ -39,7 +39,9 @@
 // 2021 (Bloomberg called it three months old on 2022-01-28) and is built on
 // Snapp!'s stack. Parham gave the dates on 2026-12-10 and the title on
 // 2026-12-11: Principal Software Engineer (first given as Software Engineer).
-// The bullets are
+// The model-serving bullet's data validation is Parham's word (2026-12-11);
+// the shadow models, A/B tests, ClickHouse features and the 750 requests/sec
+// load test are in the vault's Vidente note. The bullets are
 // his Baly work from the vault's Baly notes, written as what each piece does
 // rather than by Baly's internal service names (Parham, 2026-12-11): GitOps,
 // model serving (Vidente on Triton), dispatching (Golchin), event delivery
@@ -54,7 +56,7 @@
   location: [Remote --- UAE],
   description: list(
     [Ran *GitOps* delivery for more than a dozen production services on *AWS* (*EKS*, *EC2*, *NLB* and *ALB*): *Argo CD* and *GitLab CI*, from commit to rollout.],
-    [Put ML models into production on *Triton Inference Server*, ranking drivers for every ride and proving them through *A/B tests*.],
+    [Put the AI offering platform's ML models into production on *Triton Inference Server*, ranking drivers for every ride, with features fed live from *NATS* and *ClickHouse*: validated the input data, compared models in shadow mode and *A/B tests*, and load-tested serving to 750 requests/sec.],
     [Owned the dispatching engine that offers each ride to the best nearby drivers; retired an unused matching mode.],
     [Owned real-time delivery of ride events to driver and passenger apps over *MQTT*, polling, and push, on *NATS JetStream*.],
     [Took over driver-location services (*H3* geospatial search, availability, live tracking); tracking p99 from 80 to 10 ms.],

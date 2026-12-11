@@ -27,7 +27,8 @@
     "Data Engineering", "Data Pipelines", "Pandas", "Polars", "ETL", "ELT", "SQL",
     "Stream Processing", "Apache Spark", "EC2", "Generative AI",
     "AI Coding Agents", "Claude Code", "Pydantic AI", "LiteLLM", "Ollama",
-    "CI/CD", "GitHub Actions", "SDLC", "Software Architecture",
+    "CI/CD", "GitHub Actions", "SDLC", "Software Architecture", "Data Validation",
+    "Data Quality", "Automated Testing", "A/B Testing", "ClickHouse",
   )
   m
 } else if focus == "general" {

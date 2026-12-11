@@ -13,5 +13,8 @@ that ingest and clean heterogeneous sources (official sales records, soil
 data, satellite imagery) for price prediction, and replaced cron-based data
 processing with Airflow at consumer scale. Designed streaming on *NATS* and
 *Kafka* at 300,000+ messages/sec, and runs production workloads on *AWS*.
+Serves ML models in production with *data validation*, shadow and *A/B
+testing*.
 Builds *LLM* and RAG systems and works daily with *AI coding agents* such as
-*Claude Code*, from design to CI/CD.
+*Claude Code*, across the full *SDLC* from design and *automated testing* to
+*CI/CD*.
