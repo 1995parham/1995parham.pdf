@@ -36,31 +36,37 @@
 // Baly is the Iraqi ride-hailing super app, founded in 2021 (Bloomberg called
 // it three months old on 2022-01-28) and built on Snapp!'s stack. Parham gave
 // the title (Software Engineer) and the dates on 2026-12-10. The bullets are
-// his Baly work from the vault's Baly notes: dispatching (Golchin, Colony,
-// Garage, Murche), the messaging layer (Herald, Kalagh, Pushman, Heliograph,
-// mast, the data-team streams), the AI offering platform, chat moderation and
-// the work with the product team. The location is the headquarters, the UAE.
+// his Baly work from the vault's Baly notes: GitOps (Argo CD, GitLab CI), model
+// serving (Vidente on Triton), dispatching (Golchin, Colony, Garage, Murche,
+// Sheyda), the messaging layer (Herald, Kalagh, Pushman, Heliograph, mast),
+// the data-team streams (Puente), the Bitnami rebuild, chat moderation, the AI
+// offering platform and the product work. The location is the headquarters,
+// the UAE.
 #cv-entry(
   title: [Software Engineer],
   society: [Baly --- Iraq's leading ride-hailing super app],
   date: [Nov 2021 -- Dec 2025],
   location: [Remote --- UAE],
   description: list(
+    [Owned the team's *GitOps* pipeline: two *Argo CD* instances on *OpenShift (OKD)* and the *GitLab CI* builds behind every service.],
+    [Served ML models with *Triton Inference Server*: *Vidente* scores drivers for every ride with tree models, rolled out as A/B tests.],
     [Owned *Golchin*, which offers every ride to drivers, ranking nearby drivers over *NATS* and *RabbitMQ*.],
     [Owned *Herald*, which delivers ride events to the apps over *MQTT* (*EMQX*), *Valkey*-backed polling, and push.],
     [Owned the messaging layer: *NATS JetStream*, *Kalagh* (ride pushes), and *Pushman* (iOS *Live Activity* via *APNs*).],
     [Took over *Colony* (driver locations by *H3* hexagon), *Garage*, and *Murche*, cutting Murche's p99 from 80 ms to 10 ms.],
+    [Took over *Sheyda*, which map-matches driver locations and feeds the ETA traffic pipeline on *Kafka*.],
+    [Built *Puente*, a *NATS JetStream* to *Kafka* bridge with *Avro* and Schema Registry, and other event streams for the data team.],
     [Owned *Heliograph*, the in-app driver-passenger voice call over *WebRTC* with signaling over MQTT.],
     [Wrote *mast*, an open-source *Go* *MQTT* broker on *NATS JetStream* with a *Raft* quorum; it serves Baly Egypt.],
-    [Streamed app connection events and in-app message analytics to *NATS* for the data team to load into *ClickHouse*.],
+    [Rebuilt Baly's *Bitnami* images (Redis, RabbitMQ, MariaDB) from source after Bitnami ended its free catalog.],
     [Designed Iraqi Arabic chat moderation: a word list blocks 212 abusive terms in 20 µs; *OpenAI* checks only ambiguous words.],
     [Building the *AI offering platform* that will serve the data science team's ride-offering model.],
     [Worked closely with the product team to turn dispatching and messaging requirements into releases.],
   ),
-  tags: ("Go", "NATS", "JetStream", "RabbitMQ", "MQTT", "EMQX", "Redis", "WebRTC", "ClickHouse", "AI"),
+  tags: ("Go", "Argo CD", "GitOps", "Triton", "NATS", "Kafka", "MQTT", "EMQX", "Redis", "WebRTC", "AI"),
 )
 
-// Descriptors exist because Snapp! and Nahalco mean nothing to a
+// The descriptor exists because Snapp! means nothing to a
 // European reviewer. The scale figure is the point: it lets "300k messages/sec"
 // below be read as consumer-platform scale rather than an isolated number.
 #cv-entry-start(
@@ -116,17 +122,6 @@
   tags: ("IoT", "Mainflux", "Microservices", "Embedded"),
 )
 
-// Nahalco was a part-time role held while completing the B.Sc. (2013--2017).
-// Avidnet, a part-time role of the same years, was removed on 2026-12-10 at
-// Parham's request.
-#cv-entry(
-  title: [Software Engineer (part-time)],
-  society: [Nahalco],
-  date: [Jul 2013 -- Mar 2017],
-  location: [Tehran, Iran],
-  description: list(
-    [Developed a *GraphQL* API for the IoT Platform, enabling users to filter crop data with different filters.],
-    [Provided a data-processing pipeline using *Apache Spark* to ingest stock information.],
-  ),
-  tags: ("GraphQL", "Spark"),
-)
+// Nahalco and Avidnet, part-time roles held during the B.Sc. (2013--2017),
+// were removed on 2026-12-10 and 2026-12-11 at Parham's request, to make
+// room for the Baly entry.
