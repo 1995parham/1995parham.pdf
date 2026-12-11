@@ -12,7 +12,9 @@
 #
 # The visa line claims the permit, not the card: the residence authorisation
 # under Ley 14/2013 runs to January 2029, and the resolution states it takes
-# effect from the day it was issued rather than from the TIE being printed. It
+# effect from the day it was issued rather than from the TIE being printed.
+# The end year is left off the line (Parham, 2026-12-11): an end date invites
+# the question of what happens after it. It
 # deliberately does not say "digital nomad" — that permit is for work performed
 # for companies outside Spain, capped at 20% Spanish activity, and naming it
 # invites the question in a screening call rather than in an interview. This
@@ -87,4 +89,4 @@ letter_footer = "Cover letter"
 
         [personal.info.custom-visa]
             awesomeIcon = "passport"
-            text = "Spain residence permit to 2029 — no sponsorship required"
+            text = "Spain residence permit — no sponsorship required"

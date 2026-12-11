@@ -18,7 +18,7 @@
 // an unexplained overlap reads as an error to a recruiter.
 #cv-entry(
   title: [Senior Software Engineer (part-time until Dec 2025)],
-  society: [AveeHealth --- Canadian digital-health startup],
+  society: [AveeHealth --- Canadian digital-health company],
   date: [Jan 2025 -- Present],
   // Kept short: the location column is date_width (3.4cm), and
   // "Vancouver, B.C. (Remote)" wraps and pushes the date onto a third line.
