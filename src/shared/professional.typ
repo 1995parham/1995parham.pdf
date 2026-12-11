@@ -36,41 +36,39 @@
 // Baly is the Iraqi ride-hailing super app, founded in 2021 (Bloomberg called
 // it three months old on 2022-01-28) and built on Snapp!'s stack. Parham gave
 // the title (Software Engineer) and the dates on 2026-12-10. The bullets are
-// his Baly work from the vault's Baly notes: GitOps (Argo CD, GitLab CI), model
-// serving (Vidente on Triton), dispatching (Golchin, Colony, Garage, Murche,
-// Sheyda), the messaging layer (Herald, Kalagh, Pushman, Heliograph, mast),
-// the data-team streams (Puente), the Bitnami rebuild, chat moderation, the AI
-// offering platform and the product work. The location is the headquarters,
-// the UAE.
+// his Baly work from the vault's Baly notes, written as what each piece does
+// rather than by Baly's internal service names (Parham, 2026-12-11): GitOps,
+// model serving (Vidente on Triton), dispatching (Golchin), event delivery
+// (Herald), driver location (Colony, Garage, Murche), streams to Kafka
+// (Puente, Sheyda), mast, calls and Live Activity (Heliograph, Pushman), chat
+// moderation, the Bitnami rebuild and the AI offering platform. The location
+// is the headquarters, the UAE.
 #cv-entry(
   title: [Software Engineer],
   society: [Baly --- Iraq's leading ride-hailing super app],
   date: [Nov 2021 -- Dec 2025],
   location: [Remote --- UAE],
   description: list(
-    [Owned the team's *GitOps* pipeline: two *Argo CD* instances on *OpenShift (OKD)* and the *GitLab CI* builds behind every service.],
-    [Served ML models with *Triton Inference Server*: *Vidente* scores drivers for every ride with tree models, rolled out as A/B tests.],
-    [Owned *Golchin*, which offers every ride to drivers, ranking nearby drivers over *NATS* and *RabbitMQ*.],
-    [Owned *Herald*, which delivers ride events to the apps over *MQTT* (*EMQX*), *Valkey*-backed polling, and push.],
-    [Owned the messaging layer: *NATS JetStream*, *Kalagh* (ride pushes), and *Pushman* (iOS *Live Activity* via *APNs*).],
-    [Took over *Colony* (driver locations by *H3* hexagon), *Garage*, and *Murche*, cutting Murche's p99 from 80 ms to 10 ms.],
-    [Took over *Sheyda*, which map-matches driver locations and feeds the ETA traffic pipeline on *Kafka*.],
-    [Built *Puente*, a *NATS JetStream* to *Kafka* bridge with *Avro* and Schema Registry, and other event streams for the data team.],
-    [Owned *Heliograph*, the in-app driver-passenger voice call over *WebRTC* with signaling over MQTT.],
-    [Wrote *mast*, an open-source *Go* *MQTT* broker on *NATS JetStream* with a *Raft* quorum; it serves Baly Egypt.],
-    [Rebuilt Baly's *Bitnami* images (Redis, RabbitMQ, MariaDB) from source after Bitnami ended its free catalog.],
-    [Designed Iraqi Arabic chat moderation: a word list blocks 212 abusive terms in 20 µs; *OpenAI* checks only ambiguous words.],
-    [Building the *AI offering platform* that will serve the data science team's ride-offering model.],
-    [Worked closely with the product team to turn dispatching and messaging requirements into releases.],
+    [Ran *GitOps* delivery for more than a dozen production services: *Argo CD* on *OpenShift* and *GitLab CI*, from commit to rollout.],
+    [Put ML models into production on *Triton Inference Server*, ranking drivers for every ride and proving them through *A/B tests*.],
+    [Owned the dispatching engine that offers each ride to the best nearby drivers; retired an unused matching mode.],
+    [Owned real-time delivery of ride events to driver and passenger apps over *MQTT*, polling, and push, on *NATS JetStream*.],
+    [Took over driver-location services (*H3* geospatial search, availability, live tracking); tracking p99 from 80 to 10 ms.],
+    [Built streaming pipelines from *NATS* to *Kafka* with *Avro* and Schema Registry for the data team's analytics and ETA models.],
+    [Wrote an open-source *MQTT* broker in *Go* on *NATS JetStream* with *Raft* consensus; it now runs Baly's Egypt market.],
+    [Owned in-app voice calls over *WebRTC* and iOS *Live Activity* updates through *APNs*.],
+    [Designed moderation of abusive chat in Iraqi Arabic: word matching in 20 µs, with an *LLM* only for ambiguous words.],
+    [Rebuilt the company's base images (*Redis*, *RabbitMQ*, *MariaDB*) from source when Bitnami ended its free catalog.],
+    [Partnered with product and data science; now building the *AI platform* for the next ride-offering model.],
   ),
-  tags: ("Go", "Argo CD", "GitOps", "Triton", "NATS", "Kafka", "MQTT", "EMQX", "Redis", "WebRTC", "AI"),
+  tags: ("Go", "Argo CD", "GitOps", "Triton", "NATS", "Kafka", "MQTT", "Redis", "WebRTC", "LLM"),
 )
 
 // The descriptor exists because Snapp! means nothing to a
 // European reviewer. The scale figure is the point: it lets "300k messages/sec"
 // below be read as consumer-platform scale rather than an isolated number.
 #cv-entry-start(
-  society: [Snapp! --- Iran's largest ride-hailing platform, 50M+ users],
+  society: [Snapp! --- ride-hailing super app with 50M+ users],
   location: [Tehran, Iran],
 )
 

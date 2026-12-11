@@ -6,8 +6,8 @@
 // shared/professional.typ or shared/projects.typ, or by Parham's own tooling
 // (Claude Code skills and MCP servers). Snowflake is deliberately absent: no
 // entry evidences it.
-Senior software and data engineer with a Ph.D. and over 10 years of
-experience building *data pipelines*, backend services and cloud platforms in
+Barcelona-based senior software and data engineer with a Ph.D. and over 10
+years of experience building *data pipelines*, backend services and cloud platforms in
 *Python* and *Go*. Built *ETL/ELT* pipelines on *Airflow*, with *Pandas* and *Polars*, that
 ingest and clean heterogeneous sources (official sales records, soil data, satellite imagery)
 for price prediction, and replaced cron-based data processing with Airflow at

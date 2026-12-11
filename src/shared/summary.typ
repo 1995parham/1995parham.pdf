@@ -2,11 +2,9 @@
 
 #cv-section("Summary")
 
-Software engineer with a Ph.D. and over 10 years of experience building
-backend systems and cloud-native platforms. Proven expertise in *Go*,
-*Python*, *Kubernetes*, and *microservices architecture*, with hands-on
-success engineering high-throughput solutions handling 300,000+ messages/sec.
-Track record spanning full-stack development, distributed systems design, and
-platform engineering --- from writing production services to architecting
-company-wide infrastructure. Passionate about solving complex technical
-problems across the entire stack.
+Barcelona-based senior software and platform engineer with a Ph.D. and over
+10 years of experience building cloud-native platforms and real-time systems
+at ride-hailing scale. Expert in *Go*, *Python*, and *Kubernetes*: from
+messaging handling 300,000+ messages/sec and *GitOps* delivery to production
+ML serving and *LLM* applications. Owns systems end to end, from design and
+code to operations, working closely with product and data science.
